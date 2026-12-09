@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-04-18T15:32:17 IST" name="Suite" finished-at="2025-04-18T15:32:45 IST" duration-ms="28117">
+    <groups>
+    </groups>
+    <test started-at="2025-04-18T15:32:17 IST" name="Test" finished-at="2025-04-18T15:32:45 IST" duration-ms="28117">
+      <class name="com.Ninza.HRM.Projects.CreateProjectTest">
+        <test-method signature="addSingleProjectWithCreated()[pri:0, instance:com.Ninza.HRM.Projects.CreateProjectTest@7b2bbc3]" started-at="2025-04-18T15:32:23 IST" name="addSingleProjectWithCreated" finished-at="2025-04-18T15:32:45 IST" duration-ms="22151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addSingleProjectWithCreated -->
+        <test-method signature="addDuplicateProject()[pri:0, instance:com.Ninza.HRM.Projects.CreateProjectTest@7b2bbc3]" started-at="2025-04-18T15:32:45 IST" name="addDuplicateProject" finished-at="2025-04-18T15:32:45 IST" depends-on-methods="com.Ninza.HRM.Projects.CreateProjectTest.addSingleProjectWithCreated" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addDuplicateProject -->
+      </class> <!-- com.Ninza.HRM.Projects.CreateProjectTest -->
+      <class name="com.Ninza.HRM.Employee.CreateEmployeeTest">
+        <test-method is-config="true" signature="cofigBS()[pri:0, instance:com.Ninza.HRM.Employee.CreateEmployeeTest@128d2484]" started-at="2025-04-18T15:32:16 IST" name="cofigBS" finished-at="2025-04-18T15:32:17 IST" duration-ms="1020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBS -->
+        <test-method signature="addEmploye()[pri:0, instance:com.Ninza.HRM.Employee.CreateEmployeeTest@128d2484]" started-at="2025-04-18T15:32:17 IST" name="addEmploye" finished-at="2025-04-18T15:32:22 IST" duration-ms="5842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmploye -->
+        <test-method signature="addEmployeWithOutEmail()[pri:0, instance:com.Ninza.HRM.Employee.CreateEmployeeTest@128d2484]" started-at="2025-04-18T15:32:22 IST" name="addEmployeWithOutEmail" finished-at="2025-04-18T15:32:23 IST" duration-ms="59" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployeWithOutEmail -->
+        <test-method is-config="true" signature="confiAS()[pri:0, instance:com.Ninza.HRM.Employee.CreateEmployeeTest@128d2484]" started-at="2025-04-18T15:32:45 IST" name="confiAS" finished-at="2025-04-18T15:32:45 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiAS -->
+      </class> <!-- com.Ninza.HRM.Employee.CreateEmployeeTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
